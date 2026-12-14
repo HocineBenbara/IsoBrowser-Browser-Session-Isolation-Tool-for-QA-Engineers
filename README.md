@@ -1,6 +1,6 @@
 # IsoBrowser — Browser Session Isolation Tool for QA Engineers
 
-[English](#english) | [Français](#français) | [Screenshots / Captures d’écran](#screenshots--captures-décran)
+[English](#english) | [Français](#français) | [Screenshots & Demo / Captures et démo](#screenshots--demo--captures-et-démo)
 
 ![Platform](https://img.shields.io/badge/Platform-Windows%2010%20%2F%2011-blue) ![PowerShell](https://img.shields.io/badge/PowerShell-5.1-5391FE) ![QA](https://img.shields.io/badge/QA-Manual%20Testing-0D9488)
 
@@ -92,22 +92,21 @@ Windows 10 ou 11, PowerShell 5.1, et au moins un des trois navigateurs.
 
 ---
 
-## Screenshots / Captures d’écran
+## Screenshots & Demo / Captures et démo
 
-<!-- Add the PNG files to screenshots/ before uncommenting the image references below. -->
-<!--
 ### Main interface / Interface principale
+
 ![Main interface / Interface principale](screenshots/main-interface.png)
 
 ### Browser selection / Sélection du navigateur
+
 ![Browser selection / Sélection du navigateur](screenshots/browser-selection.png)
 
-### Active sessions / Sessions actives
-![Active sessions / Sessions actives](screenshots/active-sessions.png)
+### Video demonstration / Démonstration vidéo
 
-### Browser management / Gestion des navigateurs
-![Browser management / Gestion des navigateurs](screenshots/browser-management.png)
--->
+[Watch the IsoBrowser demonstration / Regarder la démonstration d'IsoBrowser](screenshots/IsoBrowser.mp4)
+
+---
 
 ## Author / Auteur
 
